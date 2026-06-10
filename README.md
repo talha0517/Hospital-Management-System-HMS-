@@ -102,12 +102,12 @@ This project helped me gain practical experience in:
 
 ## Author
 
-Ran Talha
+Rana Talha
 
 BS Software Engineering
 
 Foundation University School of Science & Technology (FUSST)
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/talha0517
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: www.linkedin.com/in/talha-zulfiqar-1a4b23350
